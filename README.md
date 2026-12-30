@@ -4,6 +4,8 @@
 
 A proxy scraper and checker written in Rust.
 
+> **Fork status — planning only:** the proposed Rust-first, one-shot discovery → healthy-proxy sync integration for Muse2API is documented in [ROADMAP.md](ROADMAP.md). It is awaiting Andy's approval; no connector, scheduled deployment, or production proxy synchronization has been implemented. This fork retains the upstream MIT code and history. GitHub Actions are disabled during planning to avoid running the inherited multi-platform build matrix. The upstream usage instructions below describe the original tool, not a completed Muse2API integration.
+
 It collects HTTP/SOCKS4/SOCKS5 proxies from any number of sources, verifies each one really works, and writes the survivors out with response times, geolocation and network ownership attached.
 
 ## Features
